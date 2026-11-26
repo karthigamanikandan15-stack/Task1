@@ -1,0 +1,46 @@
+
+.timeline-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.company {
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.date-badge {
+  background: #eff6ff;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.impact-list {
+  padding-left: 20px;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+.impact-list li {
+  margin-bottom: 10px;
+}
